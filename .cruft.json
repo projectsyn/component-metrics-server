@@ -1,6 +1,6 @@
 {
   "template": "https://github.com/projectsyn/commodore-component-template.git",
-  "commit": "fbeb55c3a2ee02124a15400058e090c08215b2af",
+  "commit": "0467318f7556e7003d16ce74a483f3a0be108f81",
   "checkout": "main",
   "context": {
     "cookiecutter": {
@@ -25,7 +25,7 @@
       "github_name": "component-metrics-server",
       "github_url": "https://github.com/projectsyn/component-metrics-server",
       "_template": "https://github.com/projectsyn/commodore-component-template.git",
-      "_commit": "fbeb55c3a2ee02124a15400058e090c08215b2af"
+      "_commit": "0467318f7556e7003d16ce74a483f3a0be108f81"
     }
   },
   "directory": null
